@@ -1,32 +1,28 @@
 ## Sistema Acadêmico
 
 ### CADASTRO
--[Cadastrar Aluno](Cadastrar-Aluno)
-
--[Cadastrar Disciplina](Cadastrar-Disciplina)
-
--[Cadastrar Turma](Cadastrar-Turma)
-
--[Cadastrar Professor](Cadastrar-Professor)
-
--[Cadastrar Responsável](Cadastrar-Responsável)
+- [Cadastrar Aluno](Cadastrar-Aluno)
+- [Cadastrar Disciplina](Cadastrar-Disciplina)
+- [Cadastrar Turma](Cadastrar-Turma)
+- [Cadastrar Professor](Cadastrar-Professor)
+- [Cadastrar Responsável](Cadastrar-Responsável)
 
 ### ACADÊMICO
 
--[Transferir Aluno](Transferir-Aluno)
-
--[Notas de Avaliações](Notas-Avaliações)
-
--[Notas de Trabalhos](Notas-Trabalhos)
-
--[Consultar Notas](Consultar-Notas)
-
--[Consultar Agenda das avaliações](Consultar-Agenda)
-
--[Agendar Avaliações](Agendar-Avaliações)
+- [Transferir Aluno](Transferir-Aluno)
+- [Notas de Avaliações](Notas-Avaliações)
+- [Notas de Trabalhos](Notas-Trabalhos)
+- [Consultar Notas](Consultar-Notas)
+- [Consultar Agenda das avaliações](Consultar-Agenda)
+- [Agendar Avaliações](Agendar-Avaliações)
 
 ### FINANCEIRO
-1. {Pré-Condição 1}
-2. {Pré-Condição 2}
-
+- [Gerar Mensalidade](Gerar-Mensalidade)
+- [Imprimir Boleto](Imprimir-Boleto)
+- [Envio do Boleto por Email](Boleto-Email)
+- [Consolidar Extrato Bancário](Consolidar-Extrato)
+- [Efetuar Pagamento da Mensalidade](Efetuar-Pagamento)
+- [Imprimir Recibo de Pagamento](Imprimir-Recibo)
+- [Mensalidade em Atraso](Mensalidade-Atraso)
+- [Consultar Extrato Financeiro](Consultar-Extrato)
 ### RELATÓRIOS
