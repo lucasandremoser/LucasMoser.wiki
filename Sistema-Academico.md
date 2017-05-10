@@ -25,4 +25,9 @@
 - [Imprimir Recibo de Pagamento](Imprimir-Recibo)
 - [Mensalidade em Atraso](Mensalidade-Atraso)
 - [Consultar Extrato Financeiro](Consultar-Extrato)
+
 ### RELATÓRIOS
+- [Ficha Financeira do Aluno](Ficha-Financeira)
+- [Ficha Acadêmica do Aluno](Ficha-Acadêmica)
+- [Relação de Aluno por Turma](Relação-Aluno)
+- [Extrato Financeiro de Mensalidade](Extrato-Mensalidade)
