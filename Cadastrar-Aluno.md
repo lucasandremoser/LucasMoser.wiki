@@ -1,8 +1,8 @@
 ### DESCRIÇÃO
+Efetuar Cadastro de Aluno no Sistema.
 
 ### ATORES
-1. {Ator 1}
-2. {Ator 2}
+1. Secretaria
 
 ### PRÉ-CONDIÇÕES
 1. {Pré-Condição 1}
@@ -25,10 +25,15 @@
 3. {Passo 3}
 
 ### ESTRUTURA DE DADOS
-**{Entidade 1}**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
+**Aluno**
+1. Nome
+2. Sexo
+3. Idade
+4. RG
+5. Endereço
+6. Nome do Pai
+7. Nome da Mãe
+8. Telefones para contato
 
 ### REGRA DE NEGOCIO
 1. {Regra 1}
