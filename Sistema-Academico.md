@@ -11,37 +11,22 @@
 
 -[Cadastrar Responsável](Cadastrar-Responsável)
 
-### ATORES
-1. {Ator 1}
-2. {Ator 2}
+### ACADÊMICO
 
-### PRÉ-CONDIÇÕES
+-[Transferir Aluno](Transferir-Aluno)
+
+-[Notas de Avaliações](Notas-Avaliações)
+
+-[Notas de Trabalhos](Notas-Trabalhos)
+
+-[Consultar Notas](Consultar-Notas)
+
+-[Consultar Agenda das avaliações](Consultar-Agenda)
+
+-[Agendar Avaliações](Agendar-Avaliações)
+
+### FINANCEIRO
 1. {Pré-Condição 1}
 2. {Pré-Condição 2}
 
-### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-### FLUXO ALTERNATIVO
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-### ESTRUTURA DE DADOS
-**{Entidade 1}**
-1. {Campo 1}
-2. {Campo 2}
-3. {Campo 3}
-
-### REGRA DE NEGOCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+### RELATÓRIOS
