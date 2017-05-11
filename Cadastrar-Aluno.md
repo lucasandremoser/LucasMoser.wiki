@@ -4,25 +4,20 @@ Efetuar Cadastro de Aluno no Sistema.
 ### ATORES
 1. Secretaria
 
-### PRÉ-CONDIÇÕES
-1. {Pré-Condição 1}
-2. {Pré-Condição 2}
-
 ### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1. Acessar o link "Cadastrar Aluno".
+2. Sistema abre a tela de cadastro conforme protótipo.
+3. Preenche informações nos campos solicitados.
+4. Usuário clica no botão "Salvar".
+5. Sistema Validar RN (Regra de Negocio).
+6. Sistema exibe a mensagem "Aluno Cadastrado".
 
 ### FLUXO ALTERNATIVO
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+**Alternativa ao passo 5**
+1. Usuário não preenche os campos de cadastramento. 
+2. Sistema valida RN1.
+3. Sistema exibe a mensagem "Preencha os campo obrigatório (*)".
 
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
 
 ### ESTRUTURA DE DADOS
 **Aluno**
@@ -36,6 +31,4 @@ Efetuar Cadastro de Aluno no Sistema.
 8. Telefones para contato
 
 ### REGRA DE NEGOCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
+1. Validar o preenchimento dos campos(Limite de caracteres).
