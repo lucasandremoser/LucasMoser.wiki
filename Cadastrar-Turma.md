@@ -9,7 +9,7 @@ Efetuar cadastro de turmas no sistema.
 2. Ter executado [Cadastrar Disciplina](Cadastrar-Disciplina)
 
 ### FLUXO PRINCIPAL
-1. Acessar o link "Cadastro de Turma".
+1. Acessar o link "Cadastrar de Turma".
 2. Sistema mostra consulta de turmas.
 3. Usuário clica no botão "Cadastrar".
 4. Sistema abre a tela de cadastro conforme protótipo.
@@ -20,7 +20,7 @@ Efetuar cadastro de turmas no sistema.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 7**
-1. Usuário não preenche nome da turma
+1. Usuário preenche nome da turma
 2. Sistema valida RN1
 3. Sistema exibe a mensagem "Nome da turma deve conter 5 caracteres"
 
