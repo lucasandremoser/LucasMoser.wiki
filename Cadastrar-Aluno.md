@@ -31,4 +31,4 @@ Efetuar Cadastro de Aluno no Sistema.
 9. Email
 
 ### REGRA DE NEGOCIO
-1. Validar o preenchimento do campo de cadastramento. 
+1. Validar o preenchimento do campo de cadastramento(Tamanho Minimo, selecionar Opções).
