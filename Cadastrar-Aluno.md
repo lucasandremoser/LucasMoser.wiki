@@ -14,10 +14,9 @@ Efetuar Cadastro de Aluno no Sistema.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 5**
-1. Usuário não preenche os campos de cadastramento. 
+1. Usuário preenche o campo de cadastramento obrigatório 
 2. Sistema valida RN1.
-3. Sistema exibe a mensagem "Preencha os campo obrigatório (*)".
-
+3. Sistema exibe a mensagem " Preencha os campos obrigatórios (*)"
 
 ### ESTRUTURA DE DADOS
 **Aluno**
@@ -29,6 +28,7 @@ Efetuar Cadastro de Aluno no Sistema.
 6. Nome do Pai
 7. Nome da Mãe
 8. Telefones para contato
+9. Email
 
 ### REGRA DE NEGOCIO
-1. Validar o preenchimento dos campos(Limite de caracteres).
+1. Validar o preenchimento do campo de cadastramento. 
