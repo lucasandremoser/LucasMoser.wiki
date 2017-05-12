@@ -26,6 +26,7 @@ Efetuar Cadastro de Disciplina no Sistema.
 ### ESTRUTURA DE DADOS
 **Disciplina**
 1. Professor
+2. Nome
 
 ### REGRA DE NEGOCIO
 1. Validar a disciplina.
