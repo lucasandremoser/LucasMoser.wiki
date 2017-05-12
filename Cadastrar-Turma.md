@@ -29,7 +29,7 @@ Efetuar cadastro de turmas no sistema.
 1. Ano Letivo
 2. Professor
 3. Disciplina
-4. Nome
+4. Nome Turma
 5. Horários
 
 ### REGRA DE NEGOCIO
