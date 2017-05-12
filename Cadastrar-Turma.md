@@ -27,10 +27,10 @@ Efetuar cadastro de turmas no sistema.
 ### ESTRUTURA DE DADOS
 **Turma**
 1. Ano Letivo
-2. Sala
+2. Professor
 3. Disciplina
 4. Nome
-5. Curso
+5. Horários
 
 ### REGRA DE NEGOCIO
 1. RN1 - Validar nome da turma (Tamanho minimo, NÃO PERMITIR DUPLICADO)
