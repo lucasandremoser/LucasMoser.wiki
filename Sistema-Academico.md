@@ -6,6 +6,7 @@
 - [Cadastrar Turma](Cadastrar-Turma)
 - [Cadastrar Professor](Cadastrar-Professor)
 - [Cadastrar Responsável](Cadastrar-Responsável)
+- [Cadastrar Cursos](Cadastrar-Cursos)
 
 ### ACADÊMICO
 
