@@ -5,7 +5,7 @@ Efetuar Cadastro de Disciplina no Sistema.
 1. Secretaria.
 
 ### PRÉ-CONDIÇÕES
-1. [Cadastrar Professor](Cadastrar-Professor)
+1. Ter executado [Cadastrar Professor](Cadastrar-Professor)
 
 ### FLUXO PRINCIPAL
 1. Acessar o link "Cadastrar Disciplina".
@@ -26,7 +26,7 @@ Efetuar Cadastro de Disciplina no Sistema.
 ### ESTRUTURA DE DADOS
 **Disciplina**
 1. Professor
-2. Nome
+2. Nome Disciplina
 
 ### REGRA DE NEGOCIO
 1. Validar a disciplina.
