@@ -15,6 +15,12 @@ Efetuar Cadastro de Curso no Sistema.
 5. Sistema Validar RN (Regra de Negocio).
 6. Sistema exibe a mensagem "Curso salvo com sucesso"
 
+### FLUXO ALTERNATIVO
+**Alternativa ao passo 5**
+1. Usuário preenche curso
+2. Sistema valida RN1
+3. Sistema exibe a mensagem "Curso Inexistente"
+
 ### ESTRUTURA DE DADOS
 **Curso**
 1. Nome
@@ -22,3 +28,6 @@ Efetuar Cadastro de Curso no Sistema.
 3. Sexo
 4. Idade
 5. Endereço
+
+### REGRA DE NEGOCIO
+1. Validar o curso.
