@@ -8,30 +8,17 @@ Efetuar Cadastro de Curso no Sistema.
 1. Ter Executado [Cadastrar Aluno](Cadastrar-Aluno)
 
 ### FLUXO PRINCIPAL
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-### FLUXO ALTERNATIVO
-**Alternativa ao passo 1 - {Passo 1}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
-
-**Alternativa ao passo 3 - {Passo 3}**
-1. {Passo 1}
-2. {Passo 2}
-3. {Passo 3}
+1.  Acessar o link "Cadastrar Curso".
+2. Sistema mostra consulta de Cursos.
+3. Usuário preenche a informação.
+4. Usuário clica no botão "Salvar".
+5. Sistema Validar RN (Regra de Negocio).
+6. Sistema exibe a mensagem "Curso salvo com sucesso"
 
 ### ESTRUTURA DE DADOS
-**{Entidade 1}**
+**Curso**
 1. Nome
 2. Email
 3. Sexo
 4. Idade
 5. Endereço
-
-### REGRA DE NEGOCIO
-1. {Regra 1}
-2. {Regra 2}
-3. {Regra 3}
