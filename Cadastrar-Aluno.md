@@ -14,7 +14,7 @@ Efetuar Cadastro de Aluno no Sistema.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 5**
-1. Usuário preenche o campo de cadastramento obrigatório 
+1. Usuário não preenche o campos de cadastramento obrigatório 
 2. Sistema valida RN1.
 3. Sistema exibe a mensagem " Preencha os campos obrigatórios (*)"
 
