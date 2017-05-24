@@ -20,7 +20,7 @@ Efetuar cadastro de turmas no sistema.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 7**
-1. Usuário preenche nome da turma
+1. Usuário não preenche nome da turma
 2. Sistema valida RN1
 3. Sistema exibe a mensagem "Nome da turma deve conter 5 caracteres"
 
