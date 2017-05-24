@@ -17,7 +17,7 @@ Efetuar Cadastro de Curso no Sistema.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 5**
-1. Usuário preenche curso
+1. Usuário não preenche curso
 2. Sistema valida RN1
 3. Sistema exibe a mensagem "Curso Inexistente"
 
