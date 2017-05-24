@@ -33,4 +33,4 @@ Efetuar cadastro de turmas no sistema.
 5. Horários
 
 ### REGRA DE NEGOCIO
-1. RN1 - Validar nome da turma (Tamanho minimo, NÃO PERMITIR DUPLICADO)
+1. Validar nome da turma (Tamanho minimo, NÃO PERMITIR DUPLICADO)
