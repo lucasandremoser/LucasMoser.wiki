@@ -25,9 +25,8 @@ Efetuar Cadastro de Curso no Sistema.
 **Curso**
 1. Nome
 2. Email
-3. Sexo
-4. Idade
-5. Endereço
+3. Idade
+4. Endereço
 
 ### REGRA DE NEGOCIO
 1. Validar o curso.
