@@ -14,7 +14,7 @@ Efetuar Cadastro de Professor no Sistema.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 5**
-1. Usuário preenche os campos de cadastramento obrigatório 
+1. Usuário não preenche os campos de cadastramento obrigatório 
 2. Sistema valida RN1.
 3. Sistema exibe a mensagem " Preencha os campos obrigatórios (*)"
 
@@ -34,4 +34,4 @@ Efetuar Cadastro de Professor no Sistema.
 12. Turma
 
 ### REGRA DE NEGOCIO
-1. Validar o preenchimento do campo de cadastramento(Tamanho Minimo, selecionar Opções).
+1. Validar o preenchimento do campos de cadastramento(Tamanho Minimo, selecionar Opções).
