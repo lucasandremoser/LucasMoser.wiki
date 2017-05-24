@@ -18,7 +18,7 @@ Efetuar Cadastro do Responsável no Sistema
 8. Sistema exibe mensagem "Responsável Salvo com sucesso"
 
 ### FLUXOS ALTERNATIVOS
-Alternativa ao passo 5.
+Alternativa ao passo 7.
 1. Usuário preenche responsável 
 2. Sistema Valida RN1
 3. Sistema exibe a mensagem "Deve preencher os campos obrigatórios"
