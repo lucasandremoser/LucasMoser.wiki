@@ -19,7 +19,7 @@ Efetuar Cadastro de Disciplina no Sistema.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 7**
-1. Usuário preenche disciplina
+1. Usuário não preenche disciplina
 2. Sistema valida RN1
 3. Sistema exibe a mensagem "Disciplina Inexistente"
 
