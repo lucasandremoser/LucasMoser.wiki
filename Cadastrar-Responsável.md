@@ -19,7 +19,7 @@ Efetuar Cadastro do Responsável no Sistema
 
 ### FLUXOS ALTERNATIVOS
 Alternativa ao passo 7.
-1. Usuário preenche responsável 
+1. Usuário não preenche responsável 
 2. Sistema Valida RN1
 3. Sistema exibe a mensagem "Deve preencher os campos obrigatórios"
 
