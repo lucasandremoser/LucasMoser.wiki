@@ -24,13 +24,14 @@ Efetuar Cadastro de Professor no Sistema.
 2. Sexo
 3. Idade
 4. RG
-5. Endereço
-6. Estado Civil
-7. Graduação
-8. Telefones para contato
-9. Email
-10. Disciplina
-11. Turma
+5. CPF
+6. Endereço
+7. Estado Civil
+8. Graduação
+9. Telefones para contato
+10. Email
+11. Disciplina
+12. Turma
 
 ### REGRA DE NEGOCIO
 1. Validar o preenchimento do campo de cadastramento(Tamanho Minimo, selecionar Opções).
