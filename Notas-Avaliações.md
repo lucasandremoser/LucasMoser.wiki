@@ -19,7 +19,7 @@ Digitalizar Notas de Avaliações dos Alunos.
 6. Sistema exibe planilha de notas.
 7. Sistema exibe aluno na turma selecionada.
 8. Usuário preenche os campos das notas.
-9. Sistema validar RN1 -  Validar Notas
+9. Sistema validar RN1 - Validar Notas
 10. Usuário seleciona opção "Finalizar"
 11. Sistema atualiza listagem de notas das avaliações dos alunos
 
