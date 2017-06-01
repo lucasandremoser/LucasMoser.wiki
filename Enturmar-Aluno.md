@@ -10,6 +10,7 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis
 
 1. Ter Executado [Cadastrar Aluno](Cadastrar-Aluno)
 2. Ter Executado [Cadastrar Turma](Cadastrar-Turma)
+3. Ter Executado [Cadastrar Responsável](Cadastrar-Responsável)
 
 ### FLUXO PRINCIPAL
 
