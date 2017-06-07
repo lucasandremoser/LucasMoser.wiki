@@ -17,35 +17,37 @@ Efetuar Transferência de Alunos.
 
 1. Usuário acessa a tela de transferência.
 2. Sistema exibe a listagem de turmas do ano letivo atual.
-3. Usuário seleciona "Transferência de Turma".
-4. Sistema exibe listagem dos alunos na turma selecionada.
-5. Usuário seleciona "".
-6. Sistema mostra os alunos aptos a fazer parte da turma.
-7. Usuário seleciona aluno(s) a serem enturmados.
-8. Usuário clica no botão "Enturmar"
-9. Sistema valida regra RN1 - Validar número máximo de alunos por turma.
-10. Sistema valida regra RN2 - Não permitir enturmação de aluno com pendência na biblioteca.
-11. Sistema valida regra RN3 - Não permitir enturmação de aluno com pendência financeira.
-12. Sistema atualiza listagem de alunos na turma.
-13. Usuário seleciona opção "Finalizar"
-14. Sistema atualiza listagem de turmas com contadores.
+3. Usuário seleciona "Transferir de Turma".
+4. Sistema exibe listagem de todas as turmas.
+5. Usuário seleciona "Transferir Aluno".
+6. Sistema mostra se o aluno esta apto a ser transferido.
+7. Usuário seleciona Turma.
+8. Usuário clica no botão "Transferir".
+9. Sistema valida regra RN1 - Não permitir transferência de aluno em ano letivo diferente.
+10. Sistema valida regra RN2 - Não permitir transferência de aluno com pendência financeira.
+11. Sistema atualiza listagem de alunos na turma.
+12. Usuário seleciona opção "Finalizar"
+13. Sistema atualiza listagem de turmas com contadores.
 
 ### FLUXO ALTERNATIVO
 **Alternativa ao passo 9 - {Validação da RN1}**
 
-1. Usuário seleciona mais alunos do que permitido no cadastro da turma
-2. Sistema exibe mensagem "Turma Acima do Limite"
-3. Sistema não efetua enturmação
+1. Usuário seleciona turma com ano letivo diferente do aluno
+2. Sistema exibe mensagem "Aluno não está no mesmo ano letivo"
+3. Sistema não efetua transferência
+
+**Alternativa ao passo 10 - {Validação da RN2}**
+
+1. Usuário seleciona aluno com pendencia financeira na instituição.
+2. Sistema exibe mensagem "Aluno Esta em Pendencia Financeira"
+3. Sistema não efetua transferência
 
 ### ESTRUTURA DE DADOS
-**Enturmação**
+**Transferir**
 
 1. Aluno
 2. Turma
-3. Data e Hora
-4. Usuário
 
 ### REGRA DE NEGOCIO
-1. RN1 - Validar número máximo de alunos por turma.
-2. RN2 - Não permitir enturmação de aluno com pendência na biblioteca.
-3. RN3 - Não permitir enturmação de aluno com pendência financeira.
+1. RN1 - Não permitir transferência de aluno em ano letivo diferente.
+2. RN2 - Não permitir transferência de aluno com pendência financeira.
