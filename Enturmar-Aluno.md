@@ -36,6 +36,18 @@ Efetuar Enturmação de Alunos em Turmas Disponíveis
 2. Sistema exibe mensagem "Turma Acima do Limite"
 3. Sistema não efetua enturmação
 
+**Alternativa ao passo 10 - {Validação da RN2}**
+
+1. Usuário seleciona aluno com pendencia financeira na biblioteca
+2. Sistema exibe mensagem "Aluno Esta em Pendencia Financeira na Biblioteca"
+3. Sistema não efetua enturmação
+
+**Alternativa ao passo 11 - {Validação da RN3}**
+
+1. Usuário seleciona aluno com pendencia financeira na instituição.
+2. Sistema exibe mensagem "Aluno Esta em Pendencia Financeira"
+3. Sistema não efetua enturmação
+
 ### ESTRUTURA DE DADOS
 **Enturmação**
 
