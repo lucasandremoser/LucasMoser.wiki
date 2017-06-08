@@ -35,7 +35,7 @@ Alternativa ao passo 8 - {Validação da RN2}
 3. Sistema não autoriza o agendamento da avaliação
 
 ### ESTRUTURA DE DADOS
-**(Agendar avaliações)**
+**Agendar avaliações**
 
 1. Aluno
 2. Turma
