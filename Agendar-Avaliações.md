@@ -3,6 +3,8 @@ Efetuar o Agendamento de Avaliações.
 
 ### ATORES
 1. Professor
+2. Coordenador
+3. Secretaria
 
 ### PRÉ-CONDIÇÕES
 
