@@ -30,5 +30,4 @@ Consultar Notas de Avaliações e Trabalhos dos Alunos.
 1. Aluno
 2. Turma
 3. Disciplina
-4. Trabalho
-5. Avaliação
+4. Data
